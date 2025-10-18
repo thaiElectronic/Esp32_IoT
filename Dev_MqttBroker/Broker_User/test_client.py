@@ -3,7 +3,7 @@ from amqtt.client import MQTTClient
 from amqtt.mqtt.constants import QOS_1
 
 # Đưa username/password trực tiếp vào URL
-BROKER_URL = "mqtt://BinhRuouMo:03102004@127.0.0.1:1883"
+BROKER_URL = "mqtt://BinhRuouMo:03102004@192.168.1.109:1883"
 
 async def test_client():
     client = MQTTClient()
